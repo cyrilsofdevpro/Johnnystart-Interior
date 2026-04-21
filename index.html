@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Johnnystart Interior - Premium Interior Design</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+      background:#fafafa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#2c2c2c;
+      color:#fff;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1{
+      font-size:24px;
+      letter-spacing:1px;
+      font-weight:600;
+    }
+
+    nav a{
+      color:#fff;
+      margin-left:30px;
+      text-decoration:none;
+      font-size:14px;
+      transition:color 0.3s;
+    }
+
+    nav a:hover{
+      color:#d4af37;
+    }
+
+    .hero{
+      height:85vh;
+      background:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img/hero.jpg') center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:#fff;
+      flex-direction:column;
+    }
+
+    .hero h2{
+      font-size:56px;
+      margin-bottom:15px;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    .hero p{
+      margin:10px 0 30px 0;
+      font-size:20px;
+      font-weight:300;
+    }
+
+    .btn{
+      padding:14px 35px;
+      background:#d4af37;
+      color:#2c2c2c;
+      border:none;
+      cursor:pointer;
+      font-weight:600;
+      font-size:15px;
+      transition:background 0.3s;
+      letter-spacing:0.5px;
+    }
+
+    .btn:hover{
+      background:#e6c757;
+    }
+
+    .section{
+      padding:80px 50px;
+      text-align:center;
+    }
+
+    .section h2{
+      margin-bottom:40px;
+      font-size:42px;
+      font-weight:600;
+      color:#2c2c2c;
+    }
+
+    .section p{
+      font-size:16px;
+      max-width:600px;
+      margin:0 auto 40px;
+      color:#666;
+      line-height:1.8;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:25px;
+      max-width:1200px;
+      margin:0 auto;
+    }
+
+    .card{
+      background:#fff;
+      border-radius:8px;
+      overflow:hidden;
+      box-shadow:0 4px 15px rgba(0,0,0,0.08);
+      transition:transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      display:block;
+    }
+
+    .card p{
+      padding:20px;
+      font-size:16px;
+      color:#2c2c2c;
+      font-weight:500;
+    }
+
+    #about{
+      background:#f5f5f5;
+    }
+
+    footer{
+      background:#2c2c2c;
+      color:#fff;
+      text-align:center;
+      padding:30px 50px;
+      margin-top:60px;
+    }
+
+    .contact-form{
+      max-width:500px;
+      margin:auto;
+      display:flex;
+      flex-direction:column;
+      gap:15px;
+    }
+
+    .contact-form input, .contact-form textarea{
+      padding:12px;
+      border:1px solid #ddd;
+      border-radius:5px;
+      font-family:inherit;
+      font-size:14px;
+    }
+
+    .contact-form input:focus, .contact-form textarea:focus{
+      outline:none;
+      border-color:#d4af37;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Johnnystart Interior</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Elevate Your Space</h2>
+  <p>Premium Interior Design for Modern Living</p>
+  <button class="btn" onclick="scrollToSection()">Explore Portfolio</button>
+</section>
+
+<section class="section" id="about">
+  <h2>About Johnnystart Interior</h2>
+  <p>We are a premium interior design studio specializing in creating beautiful, functional spaces. From contemporary living rooms to sophisticated offices, we transform your vision into stunning reality with attention to every detail.</p>
+</section>
+
+<section class="section" id="projects">
+  <h2>Our Portfolio</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="img/livingroom.jpg" alt="Modern Living Room" />
+      <p>Contemporary Living Room</p>
+    </div>
+    <div class="card">
+      <img src="img/bedroom.jpg" alt="Luxury Bedroom" />
+      <p>Luxury Bedroom Design</p>
+    </div>
+    <div class="card">
+      <img src="img/office.jpg" alt="Office Space" />
+      <p>Professional Office Setup</p>
+    </div>
+    <div class="card">
+      <img src="img/img 1.jpg" alt="Interior Design 1" />
+      <p>Modern Interior Space</p>
+    </div>
+    <div class="card">
+      <img src="img/img 2.jpg" alt="Interior Design 2" />
+      <p>Elegant Design Solution</p>
+    </div>
+    <div class="card">
+      <img src="img/img 3.jpg" alt="Interior Design 3" />
+      <p>Contemporary Aesthetic</p>
+    </div>
+    <div class="card">
+      <img src="img/img 4.jpg" alt="Interior Design 4" />
+      <p>Sophisticated Style</p>
+    </div>
+    <div class="card">
+      <img src="img/img 5.jpg" alt="Interior Design 5" />
+      <p>Premium Interior</p>
+    </div>
+  </div>
+
+<section class="section" id="contact">
+  <h2>Get In Touch</h2>
+  <p>Ready to transform your space? Contact us today for a consultation.</p>
+  <form class="contact-form" onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea rows="5" placeholder="Tell us about your project"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 Johnnystart Interior. All rights reserved. | Design with passion</p>
+</footer>
+
+<script>
+function scrollToSection(){
+  document.getElementById('projects').scrollIntoView({behavior:'smooth'});
+}
+
+function sendMessage(e){
+  e.preventDefault();
+  alert("Message sent successfully! We will contact you soon.");
+}
+</script>
+
+</body>
+</html>
